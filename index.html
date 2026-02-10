@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page</title>
+    <link rel="icon" type="image/png" sizes="50x50" href="./img/fitness.png" />
+    <link
+      rel="stylesheet"
+      href="./bootstrap-5.3.8-dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      /* body {
+        background-color: black;
+      } */
+      .collapse ul a:hover {
+        background-color: rgba(18, 2, 2, 0.76);
+        border-radius: 20%;
+        text-decoration: underline;
+        box-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px white,
+          0 0 5px white,
+          0 0 7px white;
+      }
+      .navbar a:hover {
+        text-decoration: underline;
+        text-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px black,
+          0 0 4px black,
+          0 0 5px black;
+      }
+      .col-12,
+      .row {
+        box-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px white,
+          0 0 4px white,
+          0 0 5px white;
+      }
+      .carousel-caption h3 {
+        color: white;
+        text-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px white,
+          0 0 4px gold;
+      }
+      .footer-name .row {
+        box-shadow: none;
+      }
+      a {
+        text-decoration: none;
+      }
+      .collapse ul .join-btn a:hover {
+        background-color: white;
+        text-decoration: none;
+        color: black;
+        box-shadow: none;
+        text-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px white,
+          0 0 5px white,
+          0 0 7px white;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-fluid">
+      <!-- Header -->
+      <section class="header">
+        <div class="row align-items-center shadow">
+          <div class="col-12 p-0">
+            <nav class="navbar navbar-expand-lg bg-secondary">
+              <div class="container">
+                <!-- Logo + Brand -->
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                  <img
+                    src="./img/fitness.png"
+                    alt="FitLife Logo"
+                    style="width: 60px; height: 60px"
+                  />
+                  <span class="fw-bold fs-2" style="color: orange"
+                    >Fit<span style="color: red">Life</span></span
+                  >
+                </a>
+
+                <!-- Toggle Button -->
+                <button
+                  class="navbar-toggler"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#navbarSupportedContent"
+                  aria-controls="navbarSupportedContent"
+                  aria-expanded="false"
+                  aria-label="Toggle navigation"
+                >
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu -->
+                <div
+                  class="collapse navbar-collapse"
+                  id="navbarSupportedContent"
+                >
+                  <ul class="navbar-nav ms-auto mb-lg-0 text-center">
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="index.html"
+                        >Home</a
+                      >
+                    </li>
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="about.html"
+                        >About Us</a
+                      >
+                    </li>
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="programs.html"
+                        >Programs</a
+                      >
+                    </li>
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="trainer.html"
+                        >Trainers</a
+                      >
+                    </li>
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="contact.html"
+                        >Contact</a
+                      >
+                    </li>
+                    <li class="nav-item ms-lg-3 join-btn">
+                      <a
+                        class="btn btn-outline-info rounded-pill px-4"
+                        href="#join-us"
+                        >Join Today</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- Slider -->
+      <section class="slider">
+        <div class="row mt-2 shadow">
+          <div class="col-12 p-0">
+            <div id="carouselExampleCaptions" class="carousel slide">
+              <div class="carousel-indicators">
+                <button
+                  type="button"
+                  data-bs-target="#carouselExampleCaptions"
+                  data-bs-slide-to="0"
+                  class="active"
+                  aria-current="true"
+                  aria-label="Slide 1"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#carouselExampleCaptions"
+                  data-bs-slide-to="1"
+                  aria-label="Slide 2"
+                ></button>
+                <button
+                  type="button"
+                  data-bs-target="#carouselExampleCaptions"
+                  data-bs-slide-to="2"
+                  aria-label="Slide 3"
+                ></button>
+              </div>
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <img
+                    src="./img/gym1.avif"
+                    class="d-block w-100 img-fluid"
+                    style="height: 500px; object-fit: cover"
+                    alt="slider1"
+                  />
+                  <div class="carousel-caption d-none d-md-block">
+                    <h3 class="fs-2">Elite Gym</h3>
+                    <p class="fs-4">
+                      Access to premium strength equipment and personal training
+                      programs.
+                    </p>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <img
+                    src="./img/meditation1.avif"
+                    class="d-block w-100 img-fluid"
+                    style="height: 500px; object-fit: cover"
+                    alt="Silder2"
+                  />
+                  <div class="carousel-caption d-none d-md-block">
+                    <h3 class="fs-2">Yoga & Zen</h3>
+                    <p class="fs-4">
+                      Rejuvenate your mind and body with our expert-led yoga and
+                      meditation sessions.
+                    </p>
+                  </div>
+                </div>
+                <div class="carousel-item">
+                  <img
+                    src="./img/wellness.avif"
+                    class="d-block w-100 img-fluid"
+                    style="height: 500px; object-fit: cover"
+                    alt="Slider3"
+                  />
+                  <div class="carousel-caption d-none d-md-block">
+                    <h3 class="fs-2">Wellness Coaching</h3>
+                    <p class="fs-4">
+                      Nutrition plans and wellness workshops to help you stay
+                      healthy inside and out.
+                    </p>
+                  </div>
+                </div>
+              </div>
+              <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="prev"
+              >
+                <span
+                  class="carousel-control-prev-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Previous</span>
+              </button>
+              <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#carouselExampleCaptions"
+                data-bs-slide="next"
+              >
+                <span
+                  class="carousel-control-next-icon"
+                  aria-hidden="true"
+                ></span>
+                <span class="visually-hidden">Next</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Info -->
+      <section class="info mt-2">
+        <div class="row bg-light shadow">
+          <div
+            class="col-md-4 d-flex align-items-center justify-content-center p-4 mt-sm-2 mt-md-0 shadow"
+          >
+            <i class="fa-solid fa-dumbbell fs-1 text-warning pe-3"></i>
+            <h3
+              class="text-muted ps-3"
+              style="
+                font-family:
+                  &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                  &quot;Trebuchet MS&quot;, sans-serif;
+              "
+            >
+              Modern Gym
+              <p class="fw-light fst-italic fs-6 w-75 text-muted">
+                state-of-the-heart workout equipment
+              </p>
+            </h3>
+          </div>
+
+          <div
+            class="col-md-4 d-flex align-items-center justify-content-center p-4 mt-sm-2 mt-md-0 shadow"
+          >
+            <i class="fa-solid fa-spa fs-1 text-primary pe-3"></i>
+            <h3
+              class="text-muted ps-3"
+              style="
+                font-family:
+                  &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                  &quot;Trebuchet MS&quot;, sans-serif;
+              "
+            >
+              Yoga Studio
+              <p class="fw-light fst-italic fs-6 w-75 text-muted">
+                find your inner peace and balance
+              </p>
+            </h3>
+          </div>
+
+          <div
+            class="col-md-4 d-flex align-items-center justify-content-center p-4 mt-sm-2 mt-md-0 shadow"
+          >
+            <i class="fa-brands fa-nutritionix fs-1 text-success pe-3"></i>
+            <h3
+              class="text-muted ps-3"
+              style="
+                font-family:
+                  &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                  &quot;Trebuchet MS&quot;, sans-serif;
+              "
+            >
+              Nutritional Guidance
+              <p class="fw-light fst-italic fs-6 w-75 text-muted">
+                personlized diet and nutrition plans
+              </p>
+            </h3>
+          </div>
+        </div>
+      </section>
+
+      <!-- Card -->
+      <section class="classes mt-2">
+        <div class="row bg-light shadow">
+          <h2
+            class="text-muted text-center fw-bold p-2"
+            style="
+              font-family:
+                &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                &quot;Trebuchet MS&quot;, sans-serif;
+            "
+          >
+            <u>Our Classes</u>
+          </h2>
+          <p class="text-muted text-center p-0 fs-6">Choose Your Workout</p>
+          <div class="col-lg-3 col-md-6 col-sm-12 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/strength.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Strength"
+              />
+              <div class="card-body">
+                <h5
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Strength Training
+                </h5>
+                <p class="card-text text-muted">Build muscle and strenth.</p>
+                <a href="programs.html" class="btn btn-outline-danger">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-12 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/yogaclass.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Yoga"
+              />
+              <div class="card-body">
+                <h5
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Yoga
+                </h5>
+                <p class="card-text text-muted">
+                  Improve flexibility and relaxation.
+                </p>
+                <a href="programs.html" class="btn btn-outline-warning">Learn more</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-12 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/cardio.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Cardio"
+              />
+              <div class="card-body">
+                <h5
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Cardio
+                </h5>
+                <p class="card-text text-muted">
+                  Boost your heart rate and endurance.
+                </p>
+                <a href="programs.html" class="btn btn-outline-warning">Learn More</a>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-3 col-md-6 col-sm-12 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/personal.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Personal"
+              />
+              <div class="card-body">
+                <h5
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Personal Tranning
+                </h5>
+                <p class="card-text text-muted">
+                  get one-on-one fitness coaching.
+                </p>
+                <a href="#" class="btn btn-outline-danger">Learn More</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Trainers -->
+      <section class="trainer mt-2">
+        <div class="row bg-light shadow">
+          <h2 class="text-primary-emphasis text-center pt-2">
+            Meet our Trainers
+          </h2>
+          <p class="text-muted text-center">Expert Fitness Coaches</p>
+          <div class="col-md-4 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/trainer2.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Yoga"
+              />
+              <div class="card-body">
+                <h4
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Marcus Thorne
+                </h4>
+                <p class="card-text text-muted">Strength Trainer</p>
+                <div class="d-flex justify-content-end">
+                  <a href="trainer.html" class="btn btn-primary">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/trainer4.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Cardio"
+              />
+              <div class="card-body">
+                <h4
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Elena Rodriguez
+                </h4>
+                <p class="card-text text-muted">Yoga Instucter</p>
+                <div class="d-flex justify-content-end">
+                  <a href="trainer.html" class="btn btn-primary">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/trainer1.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Personal"
+              />
+              <div class="card-body">
+                <h5
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Aarav Sharma
+                </h5>
+                <p class="card-text text-muted">Cardio Coach</p>
+                <div class="d-flex justify-content-end">
+                  <a href="trainer.html" class="btn btn-pri">Learn More</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Information -->
+      <section class="mt-2">
+        <div class="row shadow">
+          <div class="col-md-6">
+            <img src="./img/heading.jpg" class="img-fluid h-100" alt="FitLife" />
+          </div>
+          <div
+            class="col-md-6 align-content-center text-center bg-primary-subtle p-3"
+          >
+            <h2 class="text-muted bg-body-secondary fw-bold fs-1">
+              Transform Your Body, Mind & Life
+            </h2>
+            <p class="fw-light text-muted lead mt-2">
+              Transform your body, mind, and life through expert training,
+              modern fitness programs, and a supportive environment. Build
+              strength, boost confidence, and create healthy habits that lead to
+              long-term wellness and success.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Form -->
+      <section class="register mt-2" id="join-us">
+        <div class="row bg-light d-flex align-items-center shadow">
+          <div class="col-md-6">
+            <h3
+              class="text-center p-2 text-muted fw-lighter"
+              style="
+                font-family:
+                  &quot;Franklin Gothic Medium&quot;, &quot;Arial Narrow&quot;,
+                  Arial, sans-serif;
+              "
+            >
+              We're here for you !
+            </h3>
+            <p class="text-center text-muted pb-3">
+              Get in touch by filling out the form.
+            </p>
+            <form>
+              <!-- 2 column grid layout with text inputs for the first and last names -->
+              <div class="row mb-4 shadow-none">
+                <div class="col">
+                  <div data-mdb-input-init class="form-outline">
+                    <label class="form-label" for="form6Example1"
+                      >First name</label
+                    >
+                    <input
+                      type="text"
+                      id="form6Example1"
+                      class="form-control border-secondary-subtle p-2"
+                    />
+                  </div>
+                </div>
+                <div class="col">
+                  <div data-mdb-input-init class="form-outline">
+                    <label class="form-label" for="form6Example2"
+                      >Last name</label
+                    >
+                    <input
+                      type="text"
+                      id="form6Example2"
+                      class="form-control border-secondary-subtle p-2"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="row mb-4 shadow-none">
+                <div class="col">
+                  <div data-mdb-input-init class="form-outline">
+                    <label class="form-label" for="form6Example1">Email</label>
+                    <input
+                      type="email"
+                      id="form6Example1"
+                      class="form-control border-secondary-subtle p-2"
+                    />
+                  </div>
+                </div>
+                <div class="col">
+                  <div data-mdb-input-init class="form-outline">
+                    <label class="form-label" for="form6Example2">Gender</label>
+                    <input
+                      type="text"
+                      id="form6Example2"
+                      class="form-control border-secondary-subtle p-2"
+                    />
+                  </div>
+                </div>
+              </div>
+              <div class="row mb-4 shadow-none">
+                <div class="col">
+                  <div data-mdb-input-init class="form-outline">
+                    <label class="form-label" for="form6Example1">Phone</label>
+                    <input
+                      type="number"
+                      id="form6Example1"
+                      class="form-control border-secondary-subtle p-2"
+                    />
+                  </div>
+                </div>
+                <div class="col">
+                  <div data-mdb-input-init class="form-outline">
+                    <label class="form-label" for="form6Example2"
+                      >Birthday</label
+                    >
+                    <input
+                      type="date"
+                      id="form6Example2"
+                      class="form-control border-secondary-subtle p-2"
+                    />
+                  </div>
+                </div>
+              </div>
+              <!-- Text input -->
+              <div data-mdb-input-init class="form-outline mb-4">
+                <label class="form-label" for="form6Example3">Address</label>
+                <input
+                  type="text"
+                  id="form6Example3"
+                  class="form-control border-secondary-subtle p-2"
+                />
+              </div>
+              <!-- Number input -->
+              <div data-mdb-input-init class="form-outline mb-4">
+                <label class="form-label" for="form6Example6"
+                  >More Medical Info</label
+                >
+                <input
+                  type="text"
+                  id="form6Example6"
+                  class="form-control border-secondary-subtle p-2"
+                />
+              </div>
+
+              <!-- Message input -->
+              <div data-mdb-input-init class="form-outline mb-4">
+                <label class="form-label" for="form6Example7"
+                  >Additional information</label
+                >
+                <textarea
+                  class="form-control border-secondary-subtle p-2"
+                  id="form6Example7"
+                  rows="4"
+                ></textarea>
+              </div>
+
+              <!-- Checkbox -->
+              <div class="form-check d-flex justify-content-center mb-4">
+                <input
+                  class="form-check-input me-2 border-secondary-subtle p-2"
+                  type="checkbox"
+                  value=""
+                  id="form6Example8"
+                  checked
+                />
+                <label class="form-check-label" for="form6Example8">
+                  Create an account?
+                </label>
+              </div>
+
+              <!-- Submit button -->
+              <div style="display: flex; justify-content: center">
+                <button
+                  data-mdb-ripple-init
+                  type="submit"
+                  class="btn btn-outline-primary border-secondary text-danger btn-block mb-4"
+                >
+                  SUMBIT
+                </button>
+              </div>
+            </form>
+          </div>
+          <div class="col-md-6">
+            <img
+              class="w-100 mt-md-2 shadow"
+              src="./img/form-img.png"
+              alt="Form-image"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <section class="footer mt-2">
+        <div class="row shadow">
+          <div class="col-12 p-0">
+            <!-- Remove the container if you want to extend the Footer to full width. -->
+            <div class="container-fluid p-0">
+              <!-- Footer -->
+              <footer class="text-center text-lg-start text-white bg-secondary">
+                <!-- Grid container -->
+                <div class="container-fluid pb-0">
+                  <!-- Section: Links -->
+                  <section class="footer-name">
+                    <!--Grid row-->
+                    <div class="row">
+                      <!-- Grid column -->
+                      <div class="col-md-3 col-lg-3 col-xl-3 mt-3 p-3">
+                        <a
+                          class="navbar-brand d-flex justify-content-center align-items-center"
+                          href="#"
+                        >
+                          <img
+                            src="./img/fitness.png"
+                            alt="FitLife Logo"
+                            style="width: 60px; height: 60px"
+                          />
+                          <span class="fw-bold fs-2" style="color: orange"
+                            >Fit<span style="color: red">Life</span></span
+                          >
+                        </a>
+                        <p class="p-2">
+                          Transform your life through yoga. We guide you on your
+                          journey to wellness, physical fitness, and spiritual
+                          elevation.
+                        </p>
+                      </div>
+                      <!-- Grid column -->
+
+                      <hr class="w-100 clearfix d-md-none" />
+
+                      <!-- Grid column -->
+                      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3 p-3">
+                        <h6 class="text-uppercase mb-4 font-weight-bold">
+                          Classes
+                        </h6>
+                        <p>
+                          <a class="text-white">Power Yoga</a>
+                        </p>
+                        <p>
+                          <a class="text-white">Strength Plus</a>
+                        </p>
+                        <p>
+                          <a class="text-white">Meditation</a>
+                        </p>
+                      </div>
+                      <!-- Grid column -->
+
+                      <hr class="w-100 clearfix d-md-none" />
+
+                      <!-- Grid column -->
+                      <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3 p-3">
+                        <h6 class="text-uppercase mb-4 font-weight-bold">
+                          Useful links
+                        </h6>
+                        <p>
+                          <a class="text-white" href="about.html">About</a>
+                        </p>
+                        <p>
+                          <a class="text-white" href="trainer.html">Trainers</a>
+                        </p>
+                        <p>
+                          <a class="text-white" href="programs.html">Programs</a>
+                        </p>
+                        <!-- <p>
+                          <a class="text-white" href="contact.html">Contacts</a>
+                        </p> -->
+                      </div>
+
+                      <!-- Grid column -->
+                      <hr class="w-100 clearfix d-md-none" />
+
+                      <!-- Grid column -->
+                      <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3 p-3">
+                        <h6 class="text-uppercase mb-4 font-weight-bold">
+                          Contact
+                        </h6>
+                        <p>
+                          <i class="fas fa-home mr-3"></i> Karve Putla ,Kothrud
+                          , Pune
+                        </p>
+                        <p>
+                          <i class="fas fa-envelope mr-3"></i> info@gmail.com
+                        </p>
+                        <p><i class="fas fa-phone mr-3"></i> +91 7887541462</p>
+                        <p><i class="fas fa-print mr-3"></i> +91 9825487954</p>
+                      </div>
+                      <!-- Grid column -->
+                    </div>
+                    <!--Grid row-->
+                  </section>
+                  <!-- Section: Links -->
+
+                  <hr class="my-3" />
+
+                  <!-- Section: Copyright -->
+                  <section class="footer-name p-3 pt-0">
+                    <div class="row d-flex align-items-center">
+                      <!-- Grid column -->
+                      <div class="col-md-7 col-lg-8 text-center text-md-start">
+                        <!-- Copyright -->
+                        <div class="p-3">
+                          &copy;Copyright:
+                          <a class="text-white" href="#">Fitlife.com</a>
+                        </div>
+                        <!-- Copyright -->
+                      </div>
+                      <!-- Grid column -->
+
+                      <!-- Grid column -->
+                      <div
+                        class="col-md-5 col-lg-4 ml-lg-0 text-center text-md-end"
+                      >
+                        <!-- Facebook -->
+                        <a
+                          class="btn btn-outline-light btn-floating m-1"
+                          class="text-white"
+                          role="button"
+                          ><i class="fab fa-facebook-f"></i
+                        ></a>
+
+                        <!-- Twitter -->
+                        <a
+                          class="btn btn-outline-light btn-floating m-1"
+                          class="text-white"
+                          role="button"
+                          ><i class="fab fa-twitter"></i
+                        ></a>
+
+                        <!-- Google -->
+                        <a
+                          class="btn btn-outline-light btn-floating m-1"
+                          class="text-white"
+                          role="button"
+                          ><i class="fab fa-google"></i
+                        ></a>
+
+                        <!-- Instagram -->
+                        <a
+                          class="btn btn-outline-light btn-floating m-1"
+                          class="text-white"
+                          role="button"
+                          ><i class="fab fa-instagram"></i
+                        ></a>
+                      </div>
+                      <!-- Grid column -->
+                    </div>
+                  </section>
+                  <!-- Section: Copyright -->
+                </div>
+                <!-- Grid container -->
+              </footer>
+              <!-- Footer -->
+            </div>
+            <!-- End of .container -->
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

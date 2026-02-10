@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Programs</title>
+    <link rel="icon" type="image/png" sizes="50x50" href="./img/fitness.png" />
+    <link
+      rel="stylesheet"
+      href="./bootstrap-5.3.8-dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      body {
+        overflow-x: hidden;
+      }
+      .fitness-programs {
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+          url("./img/program-img.jpeg");
+        background-size: cover;
+        background-position: center;
+      }
+      .collapse ul a:hover {
+        background-color: rgba(18, 2, 2, 0.76);
+        border-radius: 20%;
+        text-decoration: underline;
+        box-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px white,
+          0 0 5px white,
+          0 0 7px white;
+      }
+      .navbar a:hover {
+        text-decoration: underline;
+        text-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px black,
+          0 0 4px black,
+          0 0 5px black;
+      }
+      .col-12,
+      .row {
+        box-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px white,
+          0 0 4px white,
+          0 0 5px white;
+      }
+      .carousel-caption h3 {
+        color: white;
+        text-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px white,
+          0 0 4px gold;
+      }
+      .footer-name .row {
+        box-shadow: none;
+      }
+      a {
+        text-decoration: none;
+      }
+      .collapse ul .join-btn a:hover {
+        background-color: white;
+        text-decoration: none;
+        color: black;
+        box-shadow: none;
+        text-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px white,
+          0 0 5px white,
+          0 0 7px white;
+      }
+      html {
+        scroll-behavior: auto;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-fluid">
+      <section class="header">
+        <div class="row align-items-center shadow">
+          <div class="col-12 p-0">
+            <nav class="navbar navbar-expand-lg bg-secondary">
+              <div class="container">
+                <!-- Logo + Brand -->
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                  <img
+                    src="./img/fitness.png"
+                    alt="FitLife Logo"
+                    style="width: 60px; height: 60px"
+                  />
+                  <span class="fw-bold fs-2" style="color: orange"
+                    >Fit<span style="color: red">Life</span></span
+                  >
+                </a>
+
+                <!-- Toggle Button -->
+                <button
+                  class="navbar-toggler"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#navbarSupportedContent"
+                  aria-controls="navbarSupportedContent"
+                  aria-expanded="false"
+                  aria-label="Toggle navigation"
+                >
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu -->
+                <div
+                  class="collapse navbar-collapse"
+                  id="navbarSupportedContent"
+                >
+                  <ul class="navbar-nav ms-auto mb-lg-0 text-center">
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="index.html"
+                        >Home</a
+                      >
+                    </li>
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="about.html"
+                        >About Us</a
+                      >
+                    </li>
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="programs.html"
+                        >Programs</a
+                      >
+                    </li>
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="trainer.html"
+                        >Trainers</a
+                      >
+                    </li>
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="contact.html"
+                        >Contact</a
+                      >
+                    </li>
+                    <li class="nav-item ms-lg-3 join-btn">
+                      <a
+                        class="btn btn-outline-info rounded-pill px-4"
+                        href="index.html#join-us"
+                        >Join Today</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </section>
+      <!----------------------------------------image------------------------------------------------>
+      <section class="fitness-programs mt-2">
+        <div class="container-fluid">
+          <div class="row align-items-center text-center text-white mt-2" style="height: 300px;">
+            <div class="col-12 shadow-none">
+              <h1 class="fw-bold display-5">Our Fitness Programs</h1>
+              <p class="fs-5 mt-2">
+                Choose a program that fits your lifestyle and goals
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!------------------------------------card----------------------------->
+      <section class="mt-2">
+        <div class="row shadow p-3">
+          <div class="col-12 col-sm-6 col-md-3 p-2 d-flex text-center">
+            <div class="card mx-auto m-0 h-100 w-100 shadow">
+              <img
+                src="./img/strength-build.jpeg"
+                class="card-img-top"
+                alt="Strength"
+              />
+              <div class="card-body">
+                <h4>Strength Building</h4>
+                <p class="card-text m-4">
+                  Expert in muscle building and strength & training, helping you
+                  achieve your fitness goals with effective personalized
+                  routines.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-3 p-2 d-flex text-center">
+            <div class="card mx-auto m-0 h-100 w-100 shadow">
+              <img src="./img/yoga-program.jpeg" class="card-img-top" alt="Yoga" />
+              <div class="card-body">
+                <h4>Yoga program</h4>
+                <p class="card-text mt-4">
+                  certified yoga instructor focusing on flexibility, balance,
+                  and inner peace through personalized yoga sessions.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-3 p-2 d-flex text-center">
+            <div class="card mx-auto m-0 h-100 w-100 shadow">
+              <img src="./img/cardio-program.jpg.jpeg" class="card-img-top" alt="Cardio" />
+              <div class="card-body">
+                <h4>Cardio program</h4>
+                <p class="card-text mt-3">
+                  Specialist in training, boosting your endurance, and guiding
+                  you with energetic and fun workouts.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-12 col-sm-6 col-md-3 p-2 d-flex text-center">
+            <div class="card mx-auto m-0 h-100 w-100 shadow rounded">
+              <img src="./img/weight-loss.jpeg" class="card-img-top" alt="WeightLoss" />
+              <div class="card-body">
+                <h4>Weight Loss program</h4>
+
+                <p class="card-text mt-3">
+                  Burn fat with customized workout & diet plans.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-----------------------------------------image----------------------------------------->
+      <section class="mt-2">
+        <div class="row align-items-center p-0">
+          <div class="col-12">
+            <img class="w-100 h-75" src="./img/program-img1.jpeg" alt="Programs" />
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FITNESS PROGRAMS ================= -->
+      <section class="programs-section py-5 bg-dark text-white mt-2">
+        <div class="container">
+          <!-- Heading -->
+          <div class="text-center mb-5">
+            <h2 class="fw-bold text-warning">Our Fitness Programs</h2>
+            <p class="text-light">
+              Choose a program that fits your lifestyle and goals
+            </p>
+          </div>
+
+          <!-- Number Line Programs -->
+          <div class="row g-4 shadow-none">
+            <!-- Program 1 -->
+            <div class="col-md-3">
+              <div class="p-4 text-center shadow rounded bg-secondary h-100">
+                <h1 class="display-4 fw-bold text-warning">01</h1>
+                <h5 class="fw-bold mt-3">Strength Training</h5>
+                <p class="small text-light">
+                  Build muscle, power & endurance with expert guidance.
+                </p>
+              </div>
+            </div>
+
+            <!-- Program 2 -->
+            <div class="col-md-3">
+              <div class="p-4 text-center shadow rounded bg-secondary h-100">
+                <h1 class="display-4 fw-bold text-warning">02</h1>
+                <h5 class="fw-bold mt-3">Yoga & Meditation</h5>
+                <p class="small text-light">
+                  Improve flexibility, balance & mental peace.
+                </p>
+              </div>
+            </div>
+
+            <!-- Program 3 -->
+            <div class="col-md-3">
+              <div class="p-4 text-center shadow rounded bg-secondary h-100">
+                <h1 class="display-4 fw-bold text-warning">03</h1>
+                <h5 class="fw-bold mt-3">Cardio Training</h5>
+                <p class="small text-light">
+                  boosting your endurance, and guiding you with energetic and
+                  fun workouts.
+                </p>
+              </div>
+            </div>
+
+            <!-- Program 4 -->
+
+            <div class="col-md-3">
+              <div class="p-4 text-center shadow rounded bg-secondary h-100">
+                <h1 class="display-4 fw-bold text-warning">04</h1>
+                <h5 class="fw-bold mt-3">Weight Loss</h5>
+                <p class="small text-light">
+                  Burn fat with customized workout & diet plans.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!----------------------------------------footer------------------------------------------------>
+      <section class="footer mt-2">
+        <div class="row shadow">
+          <div class="col-12 p-0">
+            <!-- Remove the container if you want to extend the Footer to full width. -->
+            <div class="container-fluid p-0">
+              <!-- Footer -->
+              <footer class="text-center text-lg-start text-white bg-secondary">
+                <!-- Grid container -->
+                <div class="container-fluid pb-0">
+                  <!-- Section: Links -->
+                  <section class="footer-name">
+                    <!--Grid row-->
+                    <div class="row">
+                      <!-- Grid column -->
+                      <div class="col-md-3 col-lg-3 col-xl-3 mt-3 p-3">
+                        <a
+                          class="navbar-brand d-flex justify-content-center align-items-center"
+                          href="#"
+                        >
+                          <img
+                            src="./img/fitness.png"
+                            alt="FitLife Logo"
+                            style="width: 60px; height: 60px"
+                          />
+                          <span class="fw-bold fs-2" style="color: orange"
+                            >Fit<span style="color: red">Life</span></span
+                          >
+                        </a>
+                        <p class="p-2">
+                          Transform your life through yoga. We guide you on your
+                          journey to wellness, physical fitness, and spiritual
+                          elevation.
+                        </p>
+                      </div>
+                      <!-- Grid column -->
+
+                      <hr class="w-100 clearfix d-md-none" />
+
+                      <!-- Grid column -->
+                      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3 p-3">
+                        <h6 class="text-uppercase mb-4 font-weight-bold">
+                          Classes
+                        </h6>
+                        <p>
+                          <a class="text-white">Power Yoga</a>
+                        </p>
+                        <p>
+                          <a class="text-white">Strength Plus</a>
+                        </p>
+                        <p>
+                          <a class="text-white">Meditation</a>
+                        </p>
+                      </div>
+                      <!-- Grid column -->
+
+                      <hr class="w-100 clearfix d-md-none" />
+
+                      <!-- Grid column -->
+                      <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3 p-3">
+                        <h6 class="text-uppercase mb-4 font-weight-bold">
+                          Useful links
+                        </h6>
+                        <p>
+                          <a class="text-white" href="about.html">About</a>
+                        </p>
+                        <p>
+                          <a class="text-white" href="trainer.html">Trainers</a>
+                        </p>
+                        <p>
+                          <a class="text-white" href="programs.html">Programs</a>
+                        </p>
+                        <!-- <p>
+                          <a class="text-white" href="contact.html">Contacts</a>
+                        </p> -->
+                      </div>
+
+                      <!-- Grid column -->
+                      <hr class="w-100 clearfix d-md-none" />
+
+                      <!-- Grid column -->
+                      <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3 p-3">
+                        <h6 class="text-uppercase mb-4 font-weight-bold">
+                          Contact
+                        </h6>
+                        <p>
+                          <i class="fas fa-home mr-3"></i> Karve Putla ,Kothrud
+                          , Pune
+                        </p>
+                        <p>
+                          <i class="fas fa-envelope mr-3"></i> info@gmail.com
+                        </p>
+                        <p><i class="fas fa-phone mr-3"></i> +91 7887541462</p>
+                        <p><i class="fas fa-print mr-3"></i> +91 9825487954</p>
+                      </div>
+                      <!-- Grid column -->
+                    </div>
+                    <!--Grid row-->
+                  </section>
+                  <!-- Section: Links -->
+
+                  <hr class="my-3" />
+
+                  <!-- Section: Copyright -->
+                  <section class="footer-name p-3 pt-0">
+                    <div class="row d-flex align-items-center">
+                      <!-- Grid column -->
+                      <div class="col-md-7 col-lg-8 text-center text-md-start">
+                        <!-- Copyright -->
+                        <div class="p-3">
+                          &copy;Copyright:
+                          <a class="text-white" href="#">Fitlife.com</a>
+                        </div>
+                        <!-- Copyright -->
+                      </div>
+                      <!-- Grid column -->
+
+                      <!-- Grid column -->
+                      <div
+                        class="col-md-5 col-lg-4 ml-lg-0 text-center text-md-end"
+                      >
+                        <!-- Facebook -->
+                        <a
+                          class="btn btn-outline-light btn-floating m-1"
+                          class="text-white"
+                          role="button"
+                          ><i class="fab fa-facebook-f"></i
+                        ></a>
+
+                        <!-- Twitter -->
+                        <a
+                          class="btn btn-outline-light btn-floating m-1"
+                          class="text-white"
+                          role="button"
+                          ><i class="fab fa-twitter"></i
+                        ></a>
+
+                        <!-- Google -->
+                        <a
+                          class="btn btn-outline-light btn-floating m-1"
+                          class="text-white"
+                          role="button"
+                          ><i class="fab fa-google"></i
+                        ></a>
+
+                        <!-- Instagram -->
+                        <a
+                          class="btn btn-outline-light btn-floating m-1"
+                          class="text-white"
+                          role="button"
+                          ><i class="fab fa-instagram"></i
+                        ></a>
+                      </div>
+                      <!-- Grid column -->
+                    </div>
+                  </section>
+                  <!-- Section: Copyright -->
+                </div>
+                <!-- Grid container -->
+              </footer>
+              <!-- Footer -->
+            </div>
+            <!-- End of .container -->
+          </div>
+        </div>
+      </section>
+    </div>
+    <script src="./bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>

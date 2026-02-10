@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Trainers</title>
+    <link rel="icon" type="image/png" sizes="50x50" href="./img/fitness.png" />
+    <link
+      rel="stylesheet"
+      href="./bootstrap-5.3.8-dist/css/bootstrap.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      /* body {
+        background-color: black;
+      } */
+      .collapse ul a:hover {
+        background-color: rgba(18, 2, 2, 0.76);
+        border-radius: 20%;
+        text-decoration: underline;
+        box-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px white,
+          0 0 5px white,
+          0 0 7px white;
+      }
+      .navbar a:hover {
+        text-decoration: underline;
+        text-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px black,
+          0 0 4px black,
+          0 0 5px black;
+      }
+      .col-12,
+      .row {
+        box-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px white,
+          0 0 4px white,
+          0 0 5px white;
+      }
+      .footer-name .row {
+        box-shadow: none;
+      }
+      a {
+        text-decoration: none;
+      }
+      .collapse ul .join-btn a:hover {
+        background-color: white;
+        text-decoration: none;
+        color: black;
+        box-shadow: none;
+        text-shadow:
+          0 0 1px white,
+          0 0 2px white,
+          0 0 3px white,
+          0 0 5px white,
+          0 0 7px white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container-fluid">
+      <!-- Header -->
+      <section class="header">
+        <div class="row align-items-center shadow">
+          <div class="col-12 p-0">
+            <nav class="navbar navbar-expand-lg bg-secondary">
+              <div class="container">
+                <!-- Logo + Brand -->
+                <a class="navbar-brand d-flex align-items-center" href="#">
+                  <img
+                    src="./img/fitness.png"
+                    alt="FitLife Logo"
+                    style="width: 60px; height: 60px"
+                  />
+                  <span class="fw-bold fs-2" style="color: orange"
+                    >Fit<span style="color: red">Life</span></span
+                  >
+                </a>
+
+                <!-- Toggle Button -->
+                <button
+                  class="navbar-toggler"
+                  type="button"
+                  data-bs-toggle="collapse"
+                  data-bs-target="#navbarSupportedContent"
+                  aria-controls="navbarSupportedContent"
+                  aria-expanded="false"
+                  aria-label="Toggle navigation"
+                >
+                  <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <!-- Menu -->
+                <div
+                  class="collapse navbar-collapse"
+                  id="navbarSupportedContent"
+                >
+                  <ul class="navbar-nav ms-auto mb-lg-0 text-center">
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="index.html"
+                        >Home</a
+                      >
+                    </li>
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="about.html"
+                        >About Us</a
+                      >
+                    </li>
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="programs.html"
+                        >Programs</a
+                      >
+                    </li>
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="trainer.html"
+                        >Trainers</a
+                      >
+                    </li>
+                    <li class="nav-item me-2">
+                      <a class="nav-link active text-white" href="contact.html"
+                        >Contact</a
+                      >
+                    </li>
+                    <li class="nav-item ms-lg-3 join-btn">
+                      <a
+                        class="btn btn-outline-info rounded-pill px-4"
+                        href="index.html#join-us"
+                        >Join Today</a
+                      >
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="about mt-2">
+        <div class="row shadow">
+          <div
+            class="col-12 d-flex flex-column align-items-center justify-content-center"
+          >
+            <a class="navbar-brand d-flex align-items-center" href="#">
+              <img
+                src="./img/fitness.png"
+                alt="FitLife Logo"
+                style="width: 80px; height: 80px"
+              />
+              <span class="fw-bold fs-1" style="color: orange"
+                ><u>Fit<span style="color: red">Life</span></u></span
+              >
+            </a>
+            <h3 class="fw-bold text-muted">Welcome !</h3>
+            <p class="text-muted lead p-3 w-75">
+              Unroll your mat and unwind, we guide to your first yoga class to
+              help you overcome illness, become physically fit, mentally poised
+              and spiritually elevated to contribute to your well being.
+              Yogvishwa is a premium yoga studio located in Pune. We offer
+              holistic yoga training inspired by yogic philosophies and
+              principles. At Yogvishwa, our team of dedicated professionals
+              believe in embracing yoga as a lifestyle solution. We help
+              individuals to incorporate this lifestyle which can lead them to
+              eternal wellness. We encourage them to inculcate yogic
+              philosophies in their daily routines.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us -->
+      <!-- <section class="About-us mt-2">
+        <div class="row align-items-center shadow bg-light p-3">
+          <div class="col-lg-6 mb-4 mb-lg-0">
+            <img
+              src="img/about.avif"
+              class="img-fluid rounded shadow"
+              alt="FitLife wellness center interior"
+            />
+          </div>
+
+          <div class="col-lg-6 ps-lg-5">
+            <h4 class="text-primary fw-bold text-uppercase text-center pt-2">
+              <u>Our Story</u>
+            </h4>
+            <h3
+              class="display-5 fw-bold mb-4 text-muted"
+              style="
+                font-family:
+                  &quot;Franklin Gothic Medium&quot;, &quot;Arial Narrow&quot;,
+                  Arial, sans-serif;
+              "
+            >
+              Your Journey to a Healthier Life Starts Here
+            </h3>
+            <p class="lead text-muted">
+              Founded in 2026, FitLife was created to bridge the gap between
+              physical strength and mental clarity.
+            </p>
+            <p class="mb-4 fs-6">
+              We believe that true wellness isn't just about lifting weights;
+              it's about a balanced lifestyle. Our state-of-the-art facility
+              combines a high-energy gym environment with the tranquil
+              atmosphere of a professional yoga studio and nutrition center.
+            </p>
+
+            <ul class="list-unstyled">
+              <li class="mb-2">
+                <i class="bi bi-check-circle-fill text-primary me-2"></i>
+                Certified Expert Trainers
+              </li>
+              <li class="mb-2">
+                <i class="bi bi-check-circle-fill text-primary me-2"></i>
+                Holistic Wellness Programs
+              </li>
+              <li class="mb-2">
+                <i class="bi bi-check-circle-fill text-primary me-2"></i>
+                Modern, Eco-friendly Facility
+              </li>
+            </ul>
+
+            <div class="text-end">
+              <a href="index.html" class="btn btn-primary px-4">JOIN US</a>
+            </div>
+          </div>
+        </div>
+      </section> -->
+
+      <!-- Trainers info -->
+      <section class="trainer mt-2">
+        <h2
+          class="fs-1 text-center p-2"
+          style="color: silver; text-shadow: 0 0 2px black"
+        >
+          Our Experience Teams Members
+        </h2>
+        <!-- Gym Trainer -->
+        <div class="row shadow mt-2">
+          <h2
+            class="fs-3 text-center p-2"
+            style="color: gray; text-shadow: 0 0 2px black"
+          >
+            Gym & Strength Trainers
+          </h2>
+          <div class="col-md-4 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/trainer2.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Gym"
+              />
+              <div class="card-body">
+                <h4
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Marcus Thorne
+                </h4>
+                <p class="card-text text-muted">
+                  Head of Strength & Conditioning
+                </p>
+                <p>Focus: Powerlifting</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/trainer.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Gym"
+              />
+              <div class="card-body">
+                <h4
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Sarah Jenkins
+                </h4>
+                <p class="card-text text-muted">Personal Performance Coach</p>
+                <p>Focus: HIIT & Weight Loss</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/trainer3.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Gym"
+              />
+              <div class="card-body">
+                <h4
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Dax Miller
+                </h4>
+                <p class="card-text text-muted">Functional Fitness Expert</p>
+                <p>Focus: Mobility & Athletics</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Yoga Trainer -->
+        <div class="row shadow mt-2">
+          <h2
+            class="fs-3 text-center p-2"
+            style="color: gray; text-shadow: 0 0 2px black"
+          >
+            Yoga & Mindfulness Instructors
+          </h2>
+          <div class="col-md-4 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/trainer4.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Yoga"
+              />
+              <div class="card-body">
+                <h4
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Elena Rodriguez
+                </h4>
+                <p class="card-text text-muted">Senior Yoga Master</p>
+                <p>Focus: Vinyasa & Hatha</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/trainer1.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Yoga"
+              />
+              <div class="card-body">
+                <h4
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Aarav Sharma
+                </h4>
+                <p class="card-text text-muted">
+                  Meditation & Breathwork Guide
+                </p>
+                <p>Focus: Stress Management</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/trainer7.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Yoga"
+              />
+              <div class="card-body">
+                <h4
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Maya Chen
+                </h4>
+                <p class="card-text text-muted">Holistic Flow Instructor</p>
+                <p>Focus: Flexibility & Zen</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Wellness Experts -->
+        <div class="row shadow mt-2">
+          <h2
+            class="fs-3 text-center p-2"
+            style="color: gray; text-shadow: 0 0 2px black"
+          >
+            Wellness & Nutrition Experts
+          </h2>
+          <div class="col-md-4 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/trainer6.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Wellness"
+              />
+              <div class="card-body">
+                <h4
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Dr. Julian Pierce
+                </h4>
+                <p class="card-text text-muted">Clinical Nutritionist</p>
+                <p>Focus: Meal Planning & Gut Health</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/trainer5.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Wellness"
+              />
+              <div class="card-body">
+                <h4
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Sophia Laurent
+                </h4>
+                <p class="card-text text-muted">Wellness Lifestyle Coach</p>
+                <p>Focus: Mental Well-being</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 p-4">
+            <div class="card h-100 shadow">
+              <img
+                src="./img/yogaclass.jpg"
+                class="card-img-top object-fit-cover"
+                alt="Wellness"
+              />
+              <div class="card-body">
+                <h4
+                  class="card-title"
+                  style="
+                    font-family:
+                      &quot;Gill Sans&quot;, &quot;Gill Sans MT&quot;, Calibri,
+                      &quot;Trebuchet MS&quot;, sans-serif;
+                  "
+                >
+                  Samir Mishra
+                </h4>
+                <p class="card-text text-muted">Yoga and Wellmess Instructor</p>
+                <p>Focus: Yoga and body relaxation</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Footer -->
+      <section class="footer mt-2">
+        <div class="row shadow">
+          <div class="col-12 p-0">
+            <!-- Remove the container if you want to extend the Footer to full width. -->
+            <div class="container-fluid p-0">
+              <!-- Footer -->
+              <footer class="text-center text-lg-start text-white bg-secondary">
+                <!-- Grid container -->
+                <div class="container-fluid pb-0">
+                  <!-- Section: Links -->
+                  <section class="footer-name">
+                    <!--Grid row-->
+                    <div class="row">
+                      <!-- Grid column -->
+                      <div class="col-md-3 col-lg-3 col-xl-3 mt-3 p-3">
+                        <a
+                          class="navbar-brand d-flex justify-content-center align-items-center"
+                          href="#"
+                        >
+                          <img
+                            src="./img/fitness.png"
+                            alt="FitLife Logo"
+                            style="width: 60px; height: 60px"
+                          />
+                          <span class="fw-bold fs-2" style="color: orange"
+                            >Fit<span style="color: red">Life</span></span
+                          >
+                        </a>
+                        <p class="p-2">
+                          Transform your life through yoga. We guide you on your
+                          journey to wellness, physical fitness, and spiritual
+                          elevation.
+                        </p>
+                      </div>
+                      <!-- Grid column -->
+
+                      <hr class="w-100 clearfix d-md-none" />
+
+                      <!-- Grid column -->
+                      <div class="col-md-2 col-lg-2 col-xl-2 mx-auto mt-3 p-3">
+                        <h6 class="text-uppercase mb-4 font-weight-bold">
+                          Classes
+                        </h6>
+                        <p>
+                          <a class="text-white">Power Yoga</a>
+                        </p>
+                        <p>
+                          <a class="text-white">Strength Plus</a>
+                        </p>
+                        <p>
+                          <a class="text-white">Meditation</a>
+                        </p>
+                      </div>
+                      <!-- Grid column -->
+
+                      <hr class="w-100 clearfix d-md-none" />
+
+                      <!-- Grid column -->
+                      <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3 p-3">
+                        <h6 class="text-uppercase mb-4 font-weight-bold">
+                          Useful links
+                        </h6>
+                        <p>
+                          <a class="text-white" href="about.html">About</a>
+                        </p>
+                        <p>
+                          <a class="text-white" href="trainer.html">Trainers</a>
+                        </p>
+                        <p>
+                          <a class="text-white" href="programs.html">Programs</a>
+                        </p>
+                        <!-- <p>
+                          <a class="text-white" href="contact.html">Contacts</a>
+                        </p> -->
+                      </div>
+
+                      <!-- Grid column -->
+                      <hr class="w-100 clearfix d-md-none" />
+
+                      <!-- Grid column -->
+                      <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3 p-3">
+                        <h6 class="text-uppercase mb-4 font-weight-bold">
+                          Contact
+                        </h6>
+                        <p>
+                          <i class="fas fa-home mr-3"></i> Karve Putla ,Kothrud
+                          , Pune
+                        </p>
+                        <p>
+                          <i class="fas fa-envelope mr-3"></i> info@gmail.com
+                        </p>
+                        <p><i class="fas fa-phone mr-3"></i> +91 7887541462</p>
+                        <p><i class="fas fa-print mr-3"></i> +91 9825487954</p>
+                      </div>
+                      <!-- Grid column -->
+                    </div>
+                    <!--Grid row-->
+                  </section>
+                  <!-- Section: Links -->
+
+                  <hr class="my-3" />
+
+                  <!-- Section: Copyright -->
+                  <section class="footer-name p-3 pt-0">
+                    <div class="row d-flex align-items-center">
+                      <!-- Grid column -->
+                      <div class="col-md-7 col-lg-8 text-center text-md-start">
+                        <!-- Copyright -->
+                        <div class="p-3">
+                          &copy;Copyright:
+                          <a class="text-white" href="#">Fitlife.com</a>
+                        </div>
+                        <!-- Copyright -->
+                      </div>
+                      <!-- Grid column -->
+
+                      <!-- Grid column -->
+                      <div
+                        class="col-md-5 col-lg-4 ml-lg-0 text-center text-md-end"
+                      >
+                        <!-- Facebook -->
+                        <a
+                          class="btn btn-outline-light btn-floating m-1"
+                          class="text-white"
+                          role="button"
+                          ><i class="fab fa-facebook-f"></i
+                        ></a>
+
+                        <!-- Twitter -->
+                        <a
+                          class="btn btn-outline-light btn-floating m-1"
+                          class="text-white"
+                          role="button"
+                          ><i class="fab fa-twitter"></i
+                        ></a>
+
+                        <!-- Google -->
+                        <a
+                          class="btn btn-outline-light btn-floating m-1"
+                          class="text-white"
+                          role="button"
+                          ><i class="fab fa-google"></i
+                        ></a>
+
+                        <!-- Instagram -->
+                        <a
+                          class="btn btn-outline-light btn-floating m-1"
+                          class="text-white"
+                          role="button"
+                          ><i class="fab fa-instagram"></i
+                        ></a>
+                      </div>
+                      <!-- Grid column -->
+                    </div>
+                  </section>
+                  <!-- Section: Copyright -->
+                </div>
+                <!-- Grid container -->
+              </footer>
+              <!-- Footer -->
+            </div>
+            <!-- End of .container -->
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="./bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
